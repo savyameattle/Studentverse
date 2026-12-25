@@ -1,0 +1,603 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4A0EDB21289AE2C600662976 /* NoteViewControllerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A0EDB20289AE2C600662976 /* NoteViewControllerExtension.swift */; };
+		4A4EA14428082AB0005239CF /* HomeViewControllerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A4EA14328082AB0005239CF /* HomeViewControllerExtension.swift */; };
+		4A565CF6280AAA6C00A3DB5A /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4A565CF4280AAA6C00A3DB5A /* LaunchScreen.storyboard */; };
+		4A5EE59428A95249008493DC /* EventViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A5EE59328A95249008493DC /* EventViewController.swift */; };
+		4A5EE59628A96ECA008493DC /* NewEventViewControllerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A5EE59528A96ECA008493DC /* NewEventViewControllerExtension.swift */; };
+		4A65905D28B6A25B00A7E50C /* SettingsViewControllerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A65905C28B6A25B00A7E50C /* SettingsViewControllerExtension.swift */; };
+		4A69646728B1488100ADE347 /* EventViewControllerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A69646628B1488100ADE347 /* EventViewControllerExtension.swift */; };
+		4A8916F9283967320062F524 /* LogInViewControllerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A8916F8283967320062F524 /* LogInViewControllerExtension.swift */; };
+		4A8B19B528046FEB00D3B082 /* Functions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A8B19B428046FEB00D3B082 /* Functions.swift */; };
+		4A8B19B82804702100D3B082 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A8B19B72804702100D3B082 /* HomeViewController.swift */; };
+		4A8B19BA2804703600D3B082 /* GoalsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A8B19B92804703600D3B082 /* GoalsViewController.swift */; };
+		4A8B19BC2804704300D3B082 /* NotesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A8B19BB2804704300D3B082 /* NotesViewController.swift */; };
+		4A8B19BE2804707B00D3B082 /* ScheduleViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A8B19BD2804707B00D3B082 /* ScheduleViewController.swift */; };
+		4A8B19C02804708700D3B082 /* SettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A8B19BF2804708700D3B082 /* SettingsViewController.swift */; };
+		4A9487492814360D003A3F82 /* TabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A9487482814360D003A3F82 /* TabBarController.swift */; };
+		4A9BE52628202B5800D97799 /* ViewExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A9BE52528202B5800D97799 /* ViewExtension.swift */; };
+		4A9CCF7428535D500016A3D7 /* GoalsViewControllerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A9CCF7328535D500016A3D7 /* GoalsViewControllerExtension.swift */; };
+		4A9CCF7628535ED40016A3D7 /* NotesViewControllerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A9CCF7528535ED40016A3D7 /* NotesViewControllerExtension.swift */; };
+		4AA9B28C28A6A54E0052C57C /* ScheduleViewControllerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AA9B28B28A6A54E0052C57C /* ScheduleViewControllerExtension.swift */; };
+		4AA9B28E28A6AEA00052C57C /* NewEventViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AA9B28D28A6AEA00052C57C /* NewEventViewController.swift */; };
+		4AC49860280466EF0052F6C6 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC4985F280466EF0052F6C6 /* AppDelegate.swift */; };
+		4AC49862280466EF0052F6C6 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC49861280466EF0052F6C6 /* SceneDelegate.swift */; };
+		4AC49867280466EF0052F6C6 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4AC49865280466EF0052F6C6 /* Main.storyboard */; };
+		4AC49869280466F00052F6C6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4AC49868280466F00052F6C6 /* Assets.xcassets */; };
+		4ACC3A3F287DD116009BFA76 /* NewNoteViewControllerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ACC3A3E287DD116009BFA76 /* NewNoteViewControllerExtension.swift */; };
+		4AD04864285E453F005723F4 /* NewGoalViewControllerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD04863285E453F005723F4 /* NewGoalViewControllerExtension.swift */; };
+		4AD4C276283BD9080077A844 /* Variables.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD4C275283BD9080077A844 /* Variables.swift */; };
+		4AD4C278283BD92F0077A844 /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD4C277283BD92F0077A844 /* Note.swift */; };
+		4AD4C27A283BD9850077A844 /* NoteLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD4C279283BD9850077A844 /* NoteLabel.swift */; };
+		4AD4C27C283BD9C60077A844 /* GoalLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD4C27B283BD9C60077A844 /* GoalLabel.swift */; };
+		4AD4C27E283BD9D80077A844 /* Goal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD4C27D283BD9D80077A844 /* Goal.swift */; };
+		4AD4C280283BDA340077A844 /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD4C27F283BDA340077A844 /* Event.swift */; };
+		4AD6F31B289C18E000571B6A /* Montserrat-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4A93695628119AFB00DFAB6F /* Montserrat-Bold.ttf */; };
+		4AD6F31C289C18E000571B6A /* Montserrat-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4A93695A28119B0C00DFAB6F /* Montserrat-SemiBold.ttf */; };
+		4AD704F42852123E0010CB18 /* NewGoalViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD704F32852123E0010CB18 /* NewGoalViewController.swift */; };
+		4AD704F8285213B70010CB18 /* GoalViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD704F7285213B70010CB18 /* GoalViewController.swift */; };
+		4AD70DA4282E875C00A8BE79 /* SignUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A73F371280BFFC9001CB97B /* SignUpViewController.swift */; };
+		4AE11CB52825579E001EAF20 /* LogInViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AE11CB42825579E001EAF20 /* LogInViewController.swift */; };
+		4AE33F9428897A47003E6A17 /* GoalViewControllerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AE33F9328897A47003E6A17 /* GoalViewControllerExtension.swift */; };
+		4AEB3D07281966F40015DD16 /* StringExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AEB3D06281966F30015DD16 /* StringExtension.swift */; };
+		4AEB3D0928196BBB0015DD16 /* SignUpViewControllerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AEB3D0828196BBB0015DD16 /* SignUpViewControllerExtension.swift */; };
+		4AEE05B728682D980022BC9C /* GoalsTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AEE05B628682D980022BC9C /* GoalsTableViewCell.swift */; };
+		4AEE05B928682DB90022BC9C /* NotesTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AEE05B828682DB90022BC9C /* NotesTableViewCell.swift */; };
+		4AF3A58828587F56003F8E2B /* NewNoteViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AF3A58728587F56003F8E2B /* NewNoteViewController.swift */; };
+		4AF3A58A28588098003F8E2B /* NoteViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AF3A58928588098003F8E2B /* NoteViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		4A0EDB20289AE2C600662976 /* NoteViewControllerExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteViewControllerExtension.swift; sourceTree = "<group>"; };
+		4A4EA14328082AB0005239CF /* HomeViewControllerExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewControllerExtension.swift; sourceTree = "<group>"; };
+		4A565CF5280AAA6C00A3DB5A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		4A5EE59328A95249008493DC /* EventViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventViewController.swift; sourceTree = "<group>"; };
+		4A5EE59528A96ECA008493DC /* NewEventViewControllerExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewEventViewControllerExtension.swift; sourceTree = "<group>"; };
+		4A65905C28B6A25B00A7E50C /* SettingsViewControllerExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewControllerExtension.swift; sourceTree = "<group>"; };
+		4A69646628B1488100ADE347 /* EventViewControllerExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventViewControllerExtension.swift; sourceTree = "<group>"; };
+		4A73F371280BFFC9001CB97B /* SignUpViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpViewController.swift; sourceTree = "<group>"; };
+		4A8916F8283967320062F524 /* LogInViewControllerExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogInViewControllerExtension.swift; sourceTree = "<group>"; };
+		4A8B19B428046FEB00D3B082 /* Functions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Functions.swift; sourceTree = "<group>"; };
+		4A8B19B72804702100D3B082 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; usesTabs = 0; };
+		4A8B19B92804703600D3B082 /* GoalsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsViewController.swift; sourceTree = "<group>"; };
+		4A8B19BB2804704300D3B082 /* NotesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesViewController.swift; sourceTree = "<group>"; };
+		4A8B19BD2804707B00D3B082 /* ScheduleViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleViewController.swift; sourceTree = "<group>"; };
+		4A8B19BF2804708700D3B082 /* SettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewController.swift; sourceTree = "<group>"; };
+		4A93695628119AFB00DFAB6F /* Montserrat-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Montserrat-Bold.ttf"; sourceTree = "<group>"; };
+		4A93695A28119B0C00DFAB6F /* Montserrat-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Montserrat-SemiBold.ttf"; sourceTree = "<group>"; };
+		4A9487482814360D003A3F82 /* TabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarController.swift; sourceTree = "<group>"; };
+		4A9BE52528202B5800D97799 /* ViewExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewExtension.swift; sourceTree = "<group>"; };
+		4A9CCF7328535D500016A3D7 /* GoalsViewControllerExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsViewControllerExtension.swift; sourceTree = "<group>"; };
+		4A9CCF7528535ED40016A3D7 /* NotesViewControllerExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesViewControllerExtension.swift; sourceTree = "<group>"; };
+		4AA9B28B28A6A54E0052C57C /* ScheduleViewControllerExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleViewControllerExtension.swift; sourceTree = "<group>"; };
+		4AA9B28D28A6AEA00052C57C /* NewEventViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewEventViewController.swift; sourceTree = "<group>"; };
+		4AC4985C280466EF0052F6C6 /* Studentverse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Studentverse.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4AC4985F280466EF0052F6C6 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		4AC49861280466EF0052F6C6 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		4AC49866280466EF0052F6C6 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		4AC49868280466F00052F6C6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4AC4986D280466F00052F6C6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4ACC3A3E287DD116009BFA76 /* NewNoteViewControllerExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewNoteViewControllerExtension.swift; sourceTree = "<group>"; };
+		4AD04863285E453F005723F4 /* NewGoalViewControllerExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewGoalViewControllerExtension.swift; sourceTree = "<group>"; };
+		4AD4C275283BD9080077A844 /* Variables.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Variables.swift; sourceTree = "<group>"; };
+		4AD4C277283BD92F0077A844 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
+		4AD4C279283BD9850077A844 /* NoteLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteLabel.swift; sourceTree = "<group>"; };
+		4AD4C27B283BD9C60077A844 /* GoalLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalLabel.swift; sourceTree = "<group>"; };
+		4AD4C27D283BD9D80077A844 /* Goal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Goal.swift; sourceTree = "<group>"; };
+		4AD4C27F283BDA340077A844 /* Event.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Event.swift; sourceTree = "<group>"; };
+		4AD704F32852123E0010CB18 /* NewGoalViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewGoalViewController.swift; sourceTree = "<group>"; };
+		4AD704F7285213B70010CB18 /* GoalViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalViewController.swift; sourceTree = "<group>"; };
+		4AE11CB42825579E001EAF20 /* LogInViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogInViewController.swift; sourceTree = "<group>"; };
+		4AE33F9328897A47003E6A17 /* GoalViewControllerExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalViewControllerExtension.swift; sourceTree = "<group>"; };
+		4AEB3D06281966F30015DD16 /* StringExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StringExtension.swift; sourceTree = "<group>"; };
+		4AEB3D0828196BBB0015DD16 /* SignUpViewControllerExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpViewControllerExtension.swift; sourceTree = "<group>"; };
+		4AEE05B628682D980022BC9C /* GoalsTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsTableViewCell.swift; sourceTree = "<group>"; };
+		4AEE05B828682DB90022BC9C /* NotesTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesTableViewCell.swift; sourceTree = "<group>"; };
+		4AF3A58728587F56003F8E2B /* NewNoteViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewNoteViewController.swift; sourceTree = "<group>"; };
+		4AF3A58928588098003F8E2B /* NoteViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteViewController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4AC49859280466EF0052F6C6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4A4EA14228082A4B005239CF /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				4A9BE52528202B5800D97799 /* ViewExtension.swift */,
+				4AEB3D06281966F30015DD16 /* StringExtension.swift */,
+				4AEB3D0828196BBB0015DD16 /* SignUpViewControllerExtension.swift */,
+				4A8916F8283967320062F524 /* LogInViewControllerExtension.swift */,
+				4A4EA14328082AB0005239CF /* HomeViewControllerExtension.swift */,
+				4A9CCF7328535D500016A3D7 /* GoalsViewControllerExtension.swift */,
+				4AD04863285E453F005723F4 /* NewGoalViewControllerExtension.swift */,
+				4AE33F9328897A47003E6A17 /* GoalViewControllerExtension.swift */,
+				4A9CCF7528535ED40016A3D7 /* NotesViewControllerExtension.swift */,
+				4ACC3A3E287DD116009BFA76 /* NewNoteViewControllerExtension.swift */,
+				4A0EDB20289AE2C600662976 /* NoteViewControllerExtension.swift */,
+				4AA9B28B28A6A54E0052C57C /* ScheduleViewControllerExtension.swift */,
+				4A5EE59528A96ECA008493DC /* NewEventViewControllerExtension.swift */,
+				4A69646628B1488100ADE347 /* EventViewControllerExtension.swift */,
+				4A65905C28B6A25B00A7E50C /* SettingsViewControllerExtension.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		4A8B199F28046E8C00D3B082 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				4AEE05B528682CF80022BC9C /* Classes */,
+				4A4EA14228082A4B005239CF /* Extensions */,
+				4A8B19AA28046F6E00D3B082 /* ViewControllers */,
+				4A9487482814360D003A3F82 /* TabBarController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		4A8B19A228046ECD00D3B082 /* Delegates */ = {
+			isa = PBXGroup;
+			children = (
+				4AC4985F280466EF0052F6C6 /* AppDelegate.swift */,
+				4AC49861280466EF0052F6C6 /* SceneDelegate.swift */,
+			);
+			path = Delegates;
+			sourceTree = "<group>";
+		};
+		4A8B19A628046F2700D3B082 /* Storyboard */ = {
+			isa = PBXGroup;
+			children = (
+				4A565CF4280AAA6C00A3DB5A /* LaunchScreen.storyboard */,
+				4AC49865280466EF0052F6C6 /* Main.storyboard */,
+			);
+			path = Storyboard;
+			sourceTree = "<group>";
+		};
+		4A8B19AA28046F6E00D3B082 /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				4A73F371280BFFC9001CB97B /* SignUpViewController.swift */,
+				4AE11CB42825579E001EAF20 /* LogInViewController.swift */,
+				4A8B19B72804702100D3B082 /* HomeViewController.swift */,
+				4A8B19B92804703600D3B082 /* GoalsViewController.swift */,
+				4AD704F32852123E0010CB18 /* NewGoalViewController.swift */,
+				4AD704F7285213B70010CB18 /* GoalViewController.swift */,
+				4A8B19BB2804704300D3B082 /* NotesViewController.swift */,
+				4AF3A58728587F56003F8E2B /* NewNoteViewController.swift */,
+				4AF3A58928588098003F8E2B /* NoteViewController.swift */,
+				4A8B19BD2804707B00D3B082 /* ScheduleViewController.swift */,
+				4AA9B28D28A6AEA00052C57C /* NewEventViewController.swift */,
+				4A5EE59328A95249008493DC /* EventViewController.swift */,
+				4A8B19BF2804708700D3B082 /* SettingsViewController.swift */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		4A8B19AB28046F7E00D3B082 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				4A8B19AF28046FBC00D3B082 /* Structs */,
+				4A8B19B028046FC300D3B082 /* Global */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		4A8B19AF28046FBC00D3B082 /* Structs */ = {
+			isa = PBXGroup;
+			children = (
+				4AD4C277283BD92F0077A844 /* Note.swift */,
+				4AD4C279283BD9850077A844 /* NoteLabel.swift */,
+				4AD4C27B283BD9C60077A844 /* GoalLabel.swift */,
+				4AD4C27D283BD9D80077A844 /* Goal.swift */,
+				4AD4C27F283BDA340077A844 /* Event.swift */,
+			);
+			path = Structs;
+			sourceTree = "<group>";
+		};
+		4A8B19B028046FC300D3B082 /* Global */ = {
+			isa = PBXGroup;
+			children = (
+				4A8B19B428046FEB00D3B082 /* Functions.swift */,
+				4AD4C275283BD9080077A844 /* Variables.swift */,
+			);
+			path = Global;
+			sourceTree = "<group>";
+		};
+		4AC49853280466EF0052F6C6 = {
+			isa = PBXGroup;
+			children = (
+				4AC49874280467470052F6C6 /* Fonts */,
+				4AC4985E280466EF0052F6C6 /* Studentverse */,
+				4AC4985D280466EF0052F6C6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4AC4985D280466EF0052F6C6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4AC4985C280466EF0052F6C6 /* Studentverse.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4AC4985E280466EF0052F6C6 /* Studentverse */ = {
+			isa = PBXGroup;
+			children = (
+				4A8B19AB28046F7E00D3B082 /* Model */,
+				4A8B19A628046F2700D3B082 /* Storyboard */,
+				4A8B19A228046ECD00D3B082 /* Delegates */,
+				4A8B199F28046E8C00D3B082 /* View */,
+				4AC49868280466F00052F6C6 /* Assets.xcassets */,
+				4AC4986D280466F00052F6C6 /* Info.plist */,
+			);
+			path = Studentverse;
+			sourceTree = "<group>";
+		};
+		4AC49874280467470052F6C6 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				4A93695628119AFB00DFAB6F /* Montserrat-Bold.ttf */,
+				4A93695A28119B0C00DFAB6F /* Montserrat-SemiBold.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		4AEE05B528682CF80022BC9C /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				4AEE05B628682D980022BC9C /* GoalsTableViewCell.swift */,
+				4AEE05B828682DB90022BC9C /* NotesTableViewCell.swift */,
+			);
+			path = Classes;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4AC4985B280466EF0052F6C6 /* Studentverse */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4AC49870280466F00052F6C6 /* Build configuration list for PBXNativeTarget "Studentverse" */;
+			buildPhases = (
+				4AC49858280466EF0052F6C6 /* Sources */,
+				4AC49859280466EF0052F6C6 /* Frameworks */,
+				4AC4985A280466EF0052F6C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Studentverse;
+			productName = Studentverse;
+			productReference = 4AC4985C280466EF0052F6C6 /* Studentverse.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4AC49854280466EF0052F6C6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1330;
+				LastUpgradeCheck = 1330;
+				TargetAttributes = {
+					4AC4985B280466EF0052F6C6 = {
+						CreatedOnToolsVersion = 13.3;
+					};
+				};
+			};
+			buildConfigurationList = 4AC49857280466EF0052F6C6 /* Build configuration list for PBXProject "Studentverse" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4AC49853280466EF0052F6C6;
+			productRefGroup = 4AC4985D280466EF0052F6C6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4AC4985B280466EF0052F6C6 /* Studentverse */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4AC4985A280466EF0052F6C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4AD6F31B289C18E000571B6A /* Montserrat-Bold.ttf in Resources */,
+				4AD6F31C289C18E000571B6A /* Montserrat-SemiBold.ttf in Resources */,
+				4AC49869280466F00052F6C6 /* Assets.xcassets in Resources */,
+				4A565CF6280AAA6C00A3DB5A /* LaunchScreen.storyboard in Resources */,
+				4AC49867280466EF0052F6C6 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4AC49858280466EF0052F6C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4AEE05B728682D980022BC9C /* GoalsTableViewCell.swift in Sources */,
+				4A8B19BA2804703600D3B082 /* GoalsViewController.swift in Sources */,
+				4A9487492814360D003A3F82 /* TabBarController.swift in Sources */,
+				4AE33F9428897A47003E6A17 /* GoalViewControllerExtension.swift in Sources */,
+				4AD4C280283BDA340077A844 /* Event.swift in Sources */,
+				4A5EE59428A95249008493DC /* EventViewController.swift in Sources */,
+				4AA9B28C28A6A54E0052C57C /* ScheduleViewControllerExtension.swift in Sources */,
+				4A8916F9283967320062F524 /* LogInViewControllerExtension.swift in Sources */,
+				4A9CCF7628535ED40016A3D7 /* NotesViewControllerExtension.swift in Sources */,
+				4A4EA14428082AB0005239CF /* HomeViewControllerExtension.swift in Sources */,
+				4AD70DA4282E875C00A8BE79 /* SignUpViewController.swift in Sources */,
+				4AD4C27A283BD9850077A844 /* NoteLabel.swift in Sources */,
+				4A69646728B1488100ADE347 /* EventViewControllerExtension.swift in Sources */,
+				4A65905D28B6A25B00A7E50C /* SettingsViewControllerExtension.swift in Sources */,
+				4AF3A58A28588098003F8E2B /* NoteViewController.swift in Sources */,
+				4AD4C278283BD92F0077A844 /* Note.swift in Sources */,
+				4AF3A58828587F56003F8E2B /* NewNoteViewController.swift in Sources */,
+				4A8B19C02804708700D3B082 /* SettingsViewController.swift in Sources */,
+				4A8B19BE2804707B00D3B082 /* ScheduleViewController.swift in Sources */,
+				4AD4C27C283BD9C60077A844 /* GoalLabel.swift in Sources */,
+				4AEB3D0928196BBB0015DD16 /* SignUpViewControllerExtension.swift in Sources */,
+				4ACC3A3F287DD116009BFA76 /* NewNoteViewControllerExtension.swift in Sources */,
+				4A9CCF7428535D500016A3D7 /* GoalsViewControllerExtension.swift in Sources */,
+				4AD4C276283BD9080077A844 /* Variables.swift in Sources */,
+				4A5EE59628A96ECA008493DC /* NewEventViewControllerExtension.swift in Sources */,
+				4AD704F42852123E0010CB18 /* NewGoalViewController.swift in Sources */,
+				4AC49860280466EF0052F6C6 /* AppDelegate.swift in Sources */,
+				4AA9B28E28A6AEA00052C57C /* NewEventViewController.swift in Sources */,
+				4AD4C27E283BD9D80077A844 /* Goal.swift in Sources */,
+				4A8B19BC2804704300D3B082 /* NotesViewController.swift in Sources */,
+				4A0EDB21289AE2C600662976 /* NoteViewControllerExtension.swift in Sources */,
+				4A9BE52628202B5800D97799 /* ViewExtension.swift in Sources */,
+				4AEB3D07281966F40015DD16 /* StringExtension.swift in Sources */,
+				4A8B19B528046FEB00D3B082 /* Functions.swift in Sources */,
+				4AE11CB52825579E001EAF20 /* LogInViewController.swift in Sources */,
+				4AC49862280466EF0052F6C6 /* SceneDelegate.swift in Sources */,
+				4A8B19B82804702100D3B082 /* HomeViewController.swift in Sources */,
+				4AD04864285E453F005723F4 /* NewGoalViewControllerExtension.swift in Sources */,
+				4AD704F8285213B70010CB18 /* GoalViewController.swift in Sources */,
+				4AEE05B928682DB90022BC9C /* NotesTableViewCell.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		4A565CF4280AAA6C00A3DB5A /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4A565CF5280AAA6C00A3DB5A /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		4AC49865280466EF0052F6C6 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4AC49866280466EF0052F6C6 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		4AC4986E280466F00052F6C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4AC4986F280466F00052F6C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4AC49871280466F00052F6C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Studentverse/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.SavyaMeattle.Studentverse;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		4AC49872280466F00052F6C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Studentverse/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.SavyaMeattle.Studentverse;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4AC49857280466EF0052F6C6 /* Build configuration list for PBXProject "Studentverse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4AC4986E280466F00052F6C6 /* Debug */,
+				4AC4986F280466F00052F6C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4AC49870280466F00052F6C6 /* Build configuration list for PBXNativeTarget "Studentverse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4AC49871280466F00052F6C6 /* Debug */,
+				4AC49872280466F00052F6C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4AC49854280466EF0052F6C6 /* Project object */;
+}
