@@ -10,9 +10,9 @@ I started my coding journey in 2020, during the coronavirus lockdown. I learned 
 
 This is a project I worked on from April to October of 2022. 14-year-old me wanted to revolutionize the way students manage their time and organize their lives.
 
-As time passed, I had less time to work on it. As the code grew bigger, it started getting tangled up, and the bugs became too frustrating to fix. With a heavy heart, I abandoned the project in October 2022.
+As time passed, I had less time to work on it. As the codebase grew bigger, it started getting tangled up, and the bugs became too frustrating to fix. With a heavy heart, I abandoned the project in October 2022.
 
-I forgot about it for years, until I recently chanced upon it while going through old files on my computer. It was quite the throwback, to say the least. It was really cool to think about how I wanted to change an entire industry back in 10th grade. (Now, how practical that was, and how practical my idea was, is an entirely different question altogether, but at least the spirit was there.) And in this new era of vibecoding that we have entered, it's crazy to think that I spent months typing thousands of lines of code by hand and testing each version.
+I forgot about it for years, until I recently chanced upon it while going through old files on my computer. It was quite the throwback, to say the least. It was really cool to think about how I wanted to change an entire industry back in 10th grade. And in this new era of vibecoding that we have entered, it's crazy to think that I spent months typing thousands of lines of code by hand and testing each version.
 
 Studentverse never made it to the App Store. I learned that a big project gets messy really fast if you don't keep the code organized, and I didn't know how to do that yet. I'm still putting it here, because a 14-year-old cared enough to try, and that still means a lot to me.
 
