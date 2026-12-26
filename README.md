@@ -20,11 +20,20 @@ Studentverse never made it to the App Store. I learned that a big project gets m
 
 The app has 13 screens. Here are 8 of them.
 
-| Sign up | Home | Goals | New goal |
-| :---: | :---: | :---: | :---: |
-| ![Sign up](docs/images/sign-up.png) | ![Home](docs/images/home.png) | ![Goals](docs/images/goals.png) | ![New goal](docs/images/new-goal.png) |
-| **Notes** | **Schedule** | **New event** | **Settings** |
-| ![Notes](docs/images/notes.png) | ![Schedule](docs/images/schedule.png) | ![New event](docs/images/new-event.png) | ![Settings](docs/images/settings.png) |
+<table>
+  <tr>
+    <td width="25%" align="center"><sub>Sign up</sub><br><img src="docs/images/sign-up.png" alt="Sign up"></td>
+    <td width="25%" align="center"><sub>Home</sub><br><img src="docs/images/home.png" alt="Home"></td>
+    <td width="25%" align="center"><sub>Goals</sub><br><img src="docs/images/goals.png" alt="Goals"></td>
+    <td width="25%" align="center"><sub>New goal</sub><br><img src="docs/images/new-goal.png" alt="New goal"></td>
+  </tr>
+  <tr>
+    <td width="25%" align="center"><sub>Notes</sub><br><img src="docs/images/notes.png" alt="Notes"></td>
+    <td width="25%" align="center"><sub>Schedule</sub><br><img src="docs/images/schedule.png" alt="Schedule"></td>
+    <td width="25%" align="center"><sub>New event</sub><br><img src="docs/images/new-event.png" alt="New event"></td>
+    <td width="25%" align="center"><sub>Settings</sub><br><img src="docs/images/settings.png" alt="Settings"></td>
+  </tr>
+</table>
 
 These are drawings based on the app's code. They are not real screenshots.
 
